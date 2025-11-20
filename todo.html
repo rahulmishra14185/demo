@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Modern To-Do App</title>
+  <link rel="stylesheet" href="todo.css">
+</head>
+<body>
+  <div class="container">
+    <h1>📝 Welcome to <br>TO-DO</h1>
+
+    <input type="text" id="taskInput" placeholder="Enter task or type 'List' / 'Quit'">
+    
+    <button onclick="addTask()">Add Task</button>
+    <button onclick="showList()">Show List</button>
+    <button onclick="quitApp()">Quit</button>
+
+    <div id="list"></div>
+  </div>
+
+  <script src="todo.js"></script>
+</body>
+</html>
